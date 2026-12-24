@@ -1,59 +1,102 @@
 # House Price Prediction Using Multiple Linear Regression
 
-## Project Overview
+A small Python/Jupyter Notebook project that demonstrates how multiple property characteristics can be used to estimate residential house prices with **Multiple Linear Regression**.
 
-This project uses Machine Learning to predict residential house prices based on important property characteristics such as area, number of bedrooms and number of bathrooms.
+## Project overview
 
-The model applies Multiple Linear Regression to understand relationships between property features and house prices.
+The notebook builds regression models with property features such as:
 
-## Objectives
+- Area
+- Number of bedrooms
+- Number of bathrooms
+- A numeric location category in one example (rural, semi-urban, urban)
 
-- Predict house prices using property-related features.
-- Understand the relationship between property characteristics and prices.
-- Apply data preprocessing and exploratory data analysis.
-- Build and evaluate a regression model.
+The notebook uses manually defined sample data to demonstrate model fitting, prediction and visualization.
 
-## Technologies Used
+## Technologies
 
 - Python
-- NumPy
-- Pandas
-- Scikit-learn
 - Jupyter Notebook
+- Pandas
+- Matplotlib
+- Scikit-learn
 
-## Input Features
+## Repository contents
 
-| Feature | Description |
+| File | Purpose |
 |---|---|
-| Area | Property area |
-| Bedrooms | Number of bedrooms |
-| Bathrooms | Number of bathrooms |
+| `House price prediction.ipynb` | Data preparation, regression model fitting, predictions and plots |
+| `README.md` | Project overview and setup instructions |
+| `requirements.txt` | Python package dependencies |
 
-## Machine Learning Algorithm
+## Notebook workflow
 
-**Multiple Linear Regression**
+1. Create a small sample dataset using Pandas.
+2. Select property attributes as input features.
+3. Fit a `LinearRegression` model from Scikit-learn.
+4. Generate predictions.
+5. Visualize feature relationships and compare actual with predicted values.
 
-The model estimates house prices by learning the relationship between multiple independent variables and the target price.
+## Visualizations
 
-## Project Workflow
+The notebook includes plots such as:
 
-1. Dataset loading
-2. Data preprocessing
-3. Exploratory data analysis
-4. Feature selection
-5. Model training
-6. House price prediction
+- Area vs. price
+- Bedrooms vs. price
+- Bathrooms vs. price
+- Regression line
+- Actual vs. predicted price
 
-## How to Run
+## Run locally
 
-1. Clone this repository.
-2. Open the Jupyter Notebook.
-3. Install the required Python libraries.
-4. Run the notebook cells sequentially.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/PEYYALA-JASWANTH-KUMAR-REDDY/House-Price-Prediction.git
+cd House-Price-Prediction
+```
+
+### 2. Create and activate a virtual environment (recommended)
+
+Windows:
+
+```powershell
+python -m venv .venv
+.venv\\Scripts\\activate
+```
+
+macOS / Linux:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open `House price prediction.ipynb` and run the cells.
+
+## Current scope and limitations
+
+- The current notebook uses a five-row manually defined sample dataset for demonstration.
+- Model predictions are made on the same rows used for fitting. There is no held-out test set or cross-validation in the current notebook.
+- No model accuracy or generalization claim is made.
+- The location category is represented numerically in one example; a production model would need a deliberate categorical-encoding strategy.
+- A larger real-world dataset, train/test evaluation, error metrics (such as MAE, RMSE and R²), and input validation are useful next improvements.
 
 ## Author
 
 **Peyyala Jaswanth Kumar Reddy**
 
-[GitHub Profile](https://github.com/PEYYALA-JASWANTH-KUMAR-REDDY)  
-[LinkedIn Profile](https://www.linkedin.com/in/peyyala-jaswanth-kumar-reddy-a513b3321/)
+- [GitHub](https://github.com/PEYYALA-JASWANTH-KUMAR-REDDY)
+- [LinkedIn](https://www.linkedin.com/in/peyyala-jaswanth-kumar-reddy-a513b3321/)
